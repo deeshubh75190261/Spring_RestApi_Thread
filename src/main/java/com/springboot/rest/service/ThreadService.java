@@ -14,9 +14,6 @@ import com.springboot.rest.entity.Ftp_user_mst;
 public class ThreadService {
 
 	@Autowired
-	private ThreadPoolTaskExecutor taskExecutor;
-
-	@Autowired
 	private ThreadDao threadDao;
 
 	@Async("taskExecutor")
